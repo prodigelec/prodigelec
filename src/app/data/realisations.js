@@ -420,6 +420,30 @@ const realisationsData = [
     ],
   },
   {
+    slug: "prise-recharge-greenup-conde-sur-vesgres",
+    titre: "Pose d'une prise de recharge Green'up Access pour véhicule électrique",
+    description: "Pour recharger une voiture électrique à la maison, pose d'une prise renforcée Legrand Green'up Access à l'extérieur, contre le pilier de la porte de garage. Le kit prêt à poser comprend la prise IP66 avec son volet, la patère qui supporte le boîtier du cordon de recharge, et un disjoncteur différentiel 20 A 30 mA de type F, installé dans le tableau du garage sur une ligne dédiée. Tirage du câble R2V 3G2,5 mm² avec traversée du mur, puis essais, mesures et mise en service. La prise recharge jusqu'à 3,7 kW avec le cordon fourni avec le véhicule.",
+    ville: "Condé-sur-Vesgre",
+    departement: "Yvelines",
+    departementCode: "78",
+    categorie: "electricite",
+    date: "2026-12-03",
+    image: "/prise-recharge-greenup-conde-sur-vesgres.jpg",
+    imageAlt: "Prise de recharge Legrand Green'up Access grise avec sa patère, posée sur le pilier extérieur d'une porte de garage à Condé-sur-Vesgre, Yvelines",
+    photos: [
+      {
+        src: "/prise-recharge-greenup-conde-sur-vesgres-avant.jpg",
+        alt: "Pilier extérieur de la porte de garage avant la pose de la prise de recharge, à Condé-sur-Vesgre",
+        legende: "Avant : le pilier de la porte de garage, à côté de la descente d'eau, où la prise a été posée.",
+      },
+      {
+        src: "/prise-recharge-greenup-conde-sur-vesgres-disjoncteur-type-f.jpg",
+        alt: "Disjoncteur différentiel Legrand DX3 C20 30 mA type F dédié à la prise de recharge, dans le tableau électrique du garage, Condé-sur-Vesgre",
+        legende: "Dans le tableau du garage : le disjoncteur différentiel 20 A 30 mA de type F, réservé à la prise de recharge.",
+      },
+    ],
+  },
+  {
     slug: "gestionnaire-energie-calybox-saint-martin-de-nigelles",
     titre: "Remplacement d'un gestionnaire de chauffage par un Calybox 230",
     description: "L'ancien gestionnaire d'énergie Delta Dore GP36 et son boîtier d'ambiance pilotaient les radiateurs électriques à fil pilote de la maison. Dépose de l'ensemble, puis pose d'un pack Delta Dore Calybox 230 : le boîtier technique s'installe dans le tableau électrique, sur un disjoncteur dédié, et reprend les fils pilotes existants ; le nouveau boîtier d'ambiance se raccorde sur la liaison bus déjà en place, sans câble à tirer. Programmation des zones de chauffage selon les horaires du client, contrôle du délestage, essais et prise en main.",
