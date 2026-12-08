@@ -62,7 +62,7 @@ const realisationsData = [
   {
     slug: "depannage-eclairage-exterieur-thoiry",
     titre: "Dépannage de l'éclairage extérieur : projecteur et borne de jardin",
-    description: "Deux points lumineux extérieurs ne fonctionnaient plus correctement. Recherche de panne sur les lignes d'éclairage, puis reprise des raccordements dans la boîte de dérivation. L'une des lumières a été réalimentée à partir de la ligne de l'autre pour retrouver un circuit fonctionnel. Sur la borne de jardin, les vis du capot étaient foirées et empêchaient de l'ouvrir : elles ont été percées pour accéder à la lampe et la remplacer par l'ampoule fournie par le client. Essais et remise en service de l'éclairage.",
+    description: "Deux points lumineux extérieurs ne fonctionnaient plus correctement. Recherche de panne sur les lignes d'éclairage, puis reprise des raccordements dans la boîte de dérivation. L'une des lumières a été réalimentée à partir de la ligne de l'autre pour retrouver un circuit fonctionnel. Sur la borne de jardin, les vis du capot avaient la tête abîmée et ne se dévissaient plus : elles ont été percées pour accéder à la lampe et la remplacer par l'ampoule fournie par le client. Essais et remise en service de l'éclairage.",
     ville: "Thoiry",
     departement: "Yvelines",
     departementCode: "78",
@@ -74,7 +74,7 @@ const realisationsData = [
       {
         src: "/depannage-eclairage-exterieur-thoiry-borne-jardin.jpg",
         alt: "Borne d'éclairage de jardin noire avec diffuseur blanc, dans un massif, après remplacement de la lampe à Thoiry, Yvelines",
-        legende: "La borne de jardin : ses vis foirées ont été percées pour ouvrir le capot et changer la lampe.",
+        legende: "La borne de jardin : ses vis à tête abîmée ont été percées pour ouvrir le capot et changer la lampe.",
       },
     ],
   },
