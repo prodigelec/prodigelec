@@ -267,6 +267,18 @@ const realisationsData = [
     avisAuteur: "samas _Jac",
   },
   {
+    slug: "depannage-tableau-fusibles-saint-remy-sur-avre",
+    titre: "Dépannage d'un circuit sans courant sur un ancien tableau à fusibles",
+    description: "Un circuit de la maison n'avait plus de courant. Sur l'ancien tableau à porte-fusibles, la recherche de panne a mené au fusible de ce circuit, hors service. Plutôt que de remettre une cartouche, le porte-fusible a été remplacé par un disjoncteur modulaire : il protège le circuit de la même façon, se réarme d'un geste en cas de coupure, sans cartouche de rechange à trouver. Le circuit a été remis en service. Ce tableau d'origine gagnerait à être remplacé par un tableau aux normes, avec des protections différentielles 30 mA pour la sécurité des personnes.",
+    ville: "Saint-Rémy-sur-Avre",
+    departement: "Eure-et-Loir",
+    departementCode: "28",
+    categorie: "electricite",
+    date: "2026-12-04",
+    image: "/depannage-tableau-fusibles-saint-remy-sur-avre.jpg",
+    imageAlt: "Ancien tableau électrique à porte-fusibles avec disjoncteurs modulaires posés en remplacement de fusibles, à Saint-Rémy-sur-Avre, Eure-et-Loir",
+  },
+  {
     slug: "visiophone-ezviz-tp9-pro-la-queue-yvelines",
     titre: "Remplacement d'un visiophone hors service par un EZVIZ TP9 Pro",
     description: "Le visiophone d'origine ne fonctionnait plus depuis un moment. Lors d'un premier passage, j'avais posé une sonnette sans fil Urmet sur la platine hors service pour que la maison garde au moins une sonnerie, le temps de choisir le remplaçant. Retour pour le remplacement définitif avec un kit EZVIZ TP9 Pro : dépose de l'ancienne platine encastrée et de sa visière, adaptation de la réservation dans le mur pour recevoir la nouvelle platine, puis pose et paramétrage du moniteur tactile à l'intérieur. L'accès s'ouvre maintenant de quatre façons : code sur le clavier, badge ou smartphone en NFC, écran de 8 pouces dans l'entrée, et application EZVIZ à distance pour ouvrir même en étant absent.",
