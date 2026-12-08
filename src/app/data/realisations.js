@@ -1,5 +1,29 @@
 const realisationsData = [
   {
+    slug: "tableau-electrique-gtl-croth",
+    titre: "Remplacement du tableau électrique, circuit plaque à induction et prise de recharge",
+    description: "Dans une maison à Croth, l'ancien tableau à disjoncteurs d'origine a été remplacé par un tableau Legrand neuf, intégré dans une gaine technique logement. Les circuits sont répartis sur trois interrupteurs différentiels 30 mA (éclairages, prises, cuisine), dont un de type A pour la cuisine, et chaque circuit est repéré. Les anciens câbles qui ne servaient plus ont été supprimés. Création d'un circuit dédié 32 A pour la plaque à induction : perçage de la dalle et passage du câble 3G6 mm² dans le vide sanitaire jusqu'au tableau. Dans la dépendance, pose d'une prise renforcée Legrand Green'up pour recharger le véhicule électrique, avec sa patère et son disjoncteur différentiel dédié. Deux journées et demie de chantier.",
+    ville: "Croth",
+    departement: "Eure",
+    departementCode: "27",
+    categorie: "electricite",
+    date: "2026-11-26",
+    image: "/tableau-electrique-gtl-croth.jpg",
+    imageAlt: "Tableau électrique Legrand neuf à trois rangées avec interrupteurs différentiels 30 mA et circuits repérés, dans une maison à Croth, Eure",
+    photos: [
+      {
+        src: "/tableau-electrique-gtl-croth-avant.jpg",
+        alt: "Ancien tableau électrique Legrand avec disjoncteurs d'origine et étiquettes manuscrites, avant remplacement, à Croth",
+        legende: "Avant : l'ancien tableau, avec ses disjoncteurs d'origine et un repérage écrit à la main, à moitié effacé.",
+      },
+      {
+        src: "/tableau-electrique-gtl-croth-prise-recharge.jpg",
+        alt: "Prise renforcée Legrand Green'up pour la recharge d'un véhicule électrique, posée sur le mur extérieur de la dépendance à Croth, Eure",
+        legende: "La prise renforcée Green'up posée sur la dépendance, pour recharger le véhicule électrique.",
+      },
+    ],
+  },
+  {
     slug: "visiophone-tmezon-breval-yvelines",
     titre: "Installation visiophone et remplacement gâche électrique",
     description: "Le client avait acheté un visiophone Tmezon et une nouvelle gâche électrique. Pose de la platine extérieure et du poste intérieur en réutilisant la filerie existante, puis dépose de la gâche électrique hors d'usage et remplacement par celle fournie par le client.",
