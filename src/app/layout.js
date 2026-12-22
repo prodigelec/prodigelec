@@ -5,6 +5,7 @@ import Footer from "@/app/components/layout/Footer";
 import JsonLd from "@/app/components/JsonLd";
 import { MotionProvider } from "@/app/components/MotionProvider";
 import FloatingContactButtonLoader from "@/app/components/layout/FloatingContactButtonLoader";
+import HolidayNotice from "@/app/components/layout/HolidayNotice";
 
 const outfit = Outfit({
   variable: "--font-outfit",
@@ -86,6 +87,7 @@ export default function RootLayout({ children }) {
           </div>
           <Footer />
           <FloatingContactButtonLoader />
+          <HolidayNotice />
         </MotionProvider>
       </body>
     </html>
