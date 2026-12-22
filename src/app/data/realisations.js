@@ -523,6 +523,30 @@ const realisationsData = [
     ],
   },
   {
+    slug: "depannage-etincelles-connexion-gilles",
+    titre: "Dépannage après des étincelles sur une connexion électrique",
+    description: "Le client voyait des étincelles au niveau des fils, au pied d'un mur. En cause : une connexion faite avec des dominos, qui avait chauffé jusqu'à carboniser leur isolant et noircir les conducteurs. Une connexion desserrée ou fatiguée chauffe à chaque passage de courant, et c'est un départ de feu classique. Mise hors tension du circuit, coupe des parties brûlées, puis reprise des conducteurs sur des bornes de connexion neuves, logées dans un boîtier refermé par une plaque. Contrôle du circuit et remise sous tension.",
+    ville: "Gilles",
+    departement: "Eure-et-Loir",
+    departementCode: "28",
+    categorie: "electricite",
+    date: "2026-12-22",
+    image: "/depannage-etincelles-connexion-gilles.jpg",
+    imageAlt: "Dominos de connexion carbonisés et conducteurs noircis après des étincelles, au pied d'un mur, à Gilles en Eure-et-Loir",
+    photos: [
+      {
+        src: "/depannage-etincelles-connexion-gilles-reprise.jpg",
+        alt: "Conducteurs repris sur des bornes de connexion neuves après la coupe des parties brûlées, Gilles, Eure-et-Loir",
+        legende: "Les parties brûlées coupées, les conducteurs sont repris sur des bornes de connexion neuves.",
+      },
+      {
+        src: "/depannage-etincelles-connexion-gilles-finition.jpg",
+        alt: "Boîtier refermé par une plaque blanche après la reprise de la connexion, Gilles, Eure-et-Loir",
+        legende: "Après : la connexion est enfermée dans un boîtier fermé par une plaque, plus aucun fil à nu.",
+      },
+    ],
+  },
+  {
     slug: "salle-de-bain-seche-serviettes-vernouillet",
     titre: "Salle de bain : sèche-serviettes, applique et mise en sécurité",
     description: "Dans une salle de bain sous les toits, au 5e étage sans ascenseur : dépose du radiateur hors service, dont les conducteurs n'étaient isolés que par du ruban adhésif. Reprise de ces conducteurs dans une boîte de dérivation fermée, raccordement sur une sortie de câble, puis pose et fixation d'un sèche-serviettes électrique à fluide. Remplacement de l'ancienne applique par celle choisie par la cliente, pose d'une prise étanche hors volumes, distincte de l'éclairage, et remplacement de deux boîtes de dérivation dépourvues de couvercle pour sécuriser l'installation. Essais et mise en service.",
