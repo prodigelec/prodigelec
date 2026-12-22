@@ -554,6 +554,18 @@ const realisationsData = [
     imageAlt: "Centrale d'alarme Paradox Magellan affichant « Secteur1 PRÊT » après dépannage dans un bar-tabac à Saint-Lubin-des-Joncherets, Eure-et-Loir",
   },
   {
+    slug: "depannage-porte-garage-rollixo-louveciennes",
+    titre: "Intervention sur une motorisation de porte de garage Somfy Rollixo RTS",
+    description: "Intervention sur une porte de garage motorisée par un coffret Somfy Rollixo RTS. Contrôle du coffret de commande et de ses voyants de diagnostic, vérification du raccordement des cellules photoélectriques émettrice et réceptrice, qui arrêtent la porte si un obstacle passe dans son faisceau, puis réglage et essais complets d'ouverture et de fermeture depuis les télécommandes.",
+    ville: "Louveciennes",
+    departement: "Yvelines",
+    departementCode: "78",
+    categorie: "automatismes",
+    date: "2026-12-22",
+    image: "/depannage-porte-garage-rollixo-louveciennes.jpg",
+    imageAlt: "Coffret de commande Somfy Rollixo RTS d'une porte de garage motorisée, avec ses boutons de commande et voyants de diagnostic, à Louveciennes dans les Yvelines",
+  },
+  {
     slug: "creation-prise-de-terre-dreux",
     titre: "Création d'une prise de terre pour une maison qui n'en avait pas",
     description: "Dans une maison en cours de réhabilitation, l'installation n'était reliée à aucune terre : en cas de défaut sur un appareil, rien ne pouvait évacuer le courant ni faire déclencher les protections. Création d'une prise de terre par piquets, reliés par un conducteur en cuivre nu de 25 mm² posé en tranchée le long de la maison. Le circuit de terre remonte ensuite par une barrette de coupure et un conducteur de 16 mm² jusqu'au tableau neuf, protégé par des différentiels 30 mA. Mesurée avant la mise en service, la prise de terre affiche 30,6 ohms, bien en dessous des 100 ohms visés.",
