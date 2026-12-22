@@ -542,6 +542,25 @@ const realisationsData = [
     ],
   },
   {
+    slug: "eclairage-led-station-lavage-anet",
+    titre: "Éclairage LED d'une station de lavage automobile",
+    description: "Dans une station de lavage automobile, les pistes et l'aire du portique étaient éclairées par d'anciens luminaires devenus insuffisants. Remplacement par des réglettes LED étanches, adaptées à un local exposé en permanence à l'humidité et aux projections d'eau. Fixation sous la charpente métallique, au-dessus de la piste et de la porte sectionnelle, raccordement sur les circuits existants, puis essais. L'éclairage est désormais homogène sur toute la longueur de la piste, de la borne de paiement jusqu'au portique.",
+    ville: "Anet",
+    departement: "Eure-et-Loir",
+    departementCode: "28",
+    categorie: "electricite",
+    date: "2026-12-22",
+    image: "/eclairage-led-station-lavage-anet.jpg",
+    imageAlt: "Piste d'une station de lavage automobile éclairée par des réglettes LED étanches sous la charpente métallique, à Anet en Eure-et-Loir",
+    photos: [
+      {
+        src: "/eclairage-led-station-lavage-anet-reglettes.jpg",
+        alt: "Réglettes LED étanches fixées sous le bac acier, au-dessus de la porte sectionnelle d'une station de lavage, Anet, Eure-et-Loir",
+        legende: "Les réglettes LED étanches posées sous la charpente, au-dessus de la porte sectionnelle de la piste.",
+      },
+    ],
+  },
+  {
     slug: "depannage-alarme-paradox-saint-lubin-des-joncherets",
     titre: "Dépannage d'une alarme Paradox qui se déclenchait seule",
     description: "Dans un bar-tabac, l'alarme Paradox Magellan se déclenchait toute seule. Recherche de la cause dans l'historique des événements de la centrale, qui enregistre chaque déclenchement, zone par zone, avec son heure : le diagnostic a orienté vers les piles des détecteurs sans fil. Remplacement des piles, fournies par le client, puis contrôle du retour à la normale. L'installation étant vétuste, son remplacement est à prévoir pour retrouver un système fiable dans la durée.",
