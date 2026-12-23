@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "facebook": "node --env-file-if-exists=.env.local scripts/publier-facebook.mjs"
+    "facebook": "node --env-file-if-exists=.env.local scripts/publier-facebook.mjs",
+    "google": "node --env-file-if-exists=.env.local scripts/publier-google.mjs"
   },
   "dependencies": {
     "critters": "^0.0.23",
