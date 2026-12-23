@@ -3,27 +3,46 @@ import { useState, useSyncExternalStore } from "react";
 import Link from "next/link";
 import ChristmasCardArt from "./ChristmasCardArt";
 
-// Encart « Joyeuses fêtes » : affiché jusqu'à la reprise, puis il disparaît
-// tout seul (pas besoin de redéployer). Fermable, le choix est mémorisé.
+// Carte de Noël : présente sur le site jusqu'au 3 janvier inclus, puis elle
+// disparaît toute seule (pas besoin de redéployer). « Réduire » ne la retire
+// pas : elle devient un petit bandeau des dates de fermeture, qui rouvre la
+// carte d'un toucher. Le choix ne vaut que pour la visite en cours.
 const FIN_AFFICHAGE = new Date("2027-01-04T00:00:00+01:00");
-const CLE_FERMETURE = "prodigelec-fetes-2026-ferme";
+const CLE_REDUIT = "prodigelec-fetes-2026-reduit";
 
 const sAbonner = () => () => {};
 // Lu côté navigateur seulement : le serveur rend toujours « masqué », ce qui
-// évite un écart d'hydratation (date et localStorage n'existent qu'au client).
-const doitAfficher = () =>
-  new Date() < FIN_AFFICHAGE && window.localStorage.getItem(CLE_FERMETURE) !== "1";
+// évite un écart d'hydratation (date et sessionStorage n'existent qu'au client).
+const etatInitial = () => {
+  if (new Date() >= FIN_AFFICHAGE) return "masque";
+  return window.sessionStorage.getItem(CLE_REDUIT) === "1" ? "reduit" : "ouvert";
+};
 
 export default function HolidayNotice() {
-  const aAfficher = useSyncExternalStore(sAbonner, doitAfficher, () => false);
-  const [ferme, setFerme] = useState(false);
+  const etatNavigateur = useSyncExternalStore(sAbonner, etatInitial, () => "masque");
+  const [choix, setChoix] = useState(null);
+  const etat = choix ?? etatNavigateur;
 
-  if (!aAfficher || ferme) return null;
+  if (etat === "masque") return null;
 
-  const fermer = () => {
-    window.localStorage.setItem(CLE_FERMETURE, "1");
-    setFerme(true);
+  const changer = (nouvel) => {
+    window.sessionStorage.setItem(CLE_REDUIT, nouvel === "reduit" ? "1" : "0");
+    setChoix(nouvel);
   };
+
+  if (etat === "reduit") {
+    return (
+      <button
+        type="button"
+        onClick={() => changer("ouvert")}
+        aria-label="Afficher la carte de vœux et les dates de fermeture"
+        className="fixed z-[9998] left-4 bottom-28 lg:bottom-6 lg:left-6 rounded-full border border-primary/50 bg-[#0b1a2a]/95 backdrop-blur-xl shadow-2xl px-4 py-2 text-left text-xs text-white/85 hover:border-primary transition-colors"
+      >
+        <span className="font-bold text-primary">Joyeuses fêtes</span>
+        {" · "}fermé du 24/12 au 3/01, reprise le 4
+      </button>
+    );
+  }
 
   return (
     <aside
@@ -55,10 +74,10 @@ export default function HolidayNotice() {
           </Link>
           <button
             type="button"
-            onClick={fermer}
+            onClick={() => changer("reduit")}
             className="rounded-xl px-4 py-2 text-sm font-semibold text-white/70 hover:text-white hover:bg-white/5 transition-colors"
           >
-            Fermer
+            Réduire
           </button>
         </div>
       </div>
